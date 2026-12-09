@@ -219,6 +219,7 @@ int main(){
 ```
 ###Problema 6
 - Defina la estructura Paciente con los campos: char nombre[50], int edad, float altura Cree un menú para cargar estos datos de ‘n’ pacientes. ‘n’ es un entero que debe ingresar por terminal. Muestre todos los Pacientes y libere la memoria adecuadamente.
+
   ``` cpp
   #include <iostream>
 using namespace std;
@@ -259,7 +260,7 @@ int main(){
 ```
 ###Problema 7
 - Modifique el campo nombre de estructuras4.cpp utilizando operador ->
-`` cpp
+``` cpp
 #include <iostream>
 #include <string>
 using namespace std;

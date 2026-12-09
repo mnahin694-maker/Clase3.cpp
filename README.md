@@ -1,4 +1,4 @@
-# Clase3
+# Clase 3
 ### Problema 1
 Sobrecargar la función suma para que acepte tipo (float, float), donde se realiza la operación (a*b+b). -Muestre por terminal cual suma() utilizo, para cada caso, por ejemplo:
 > [INFO] suma de (int, int)

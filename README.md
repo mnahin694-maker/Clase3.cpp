@@ -131,7 +131,7 @@ int main(){
 ```
 ### Problema 4 
 - Modifique el ejemplo para poder mostrar un vector con versores fundamentales. Tenga en cuenta todos los casos para poder mostrar adecuadamente, de ser nulo indíquelo textual, solo utilizando cout << v << endl;
-  ``` cpp
+  ```cpp
   #include <iostream>
 using namespace std;
 
@@ -175,10 +175,11 @@ int main(){
 
     return 0;
 }
+
 ```
 ### Problema 5
 - En base al ejemplo de operador <<, sobre cargue operador >> para que al utilizar cin>> se solicite al usuario componentes en x e y de Vector a y Vector b
-``` cpp
+```cpp
 #include <iostream>
 using namespace std;
 
